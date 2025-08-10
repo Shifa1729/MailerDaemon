@@ -1,0 +1,3 @@
+imaplib
+pandas
+mailparser_reply
